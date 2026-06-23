@@ -1,0 +1,13 @@
+ticket_id,created_at,category,priority,channel,status,employee,issue_summary,issue_detail,resolution,resolved_at
+CN-001,2026-04-01 09:10:00,vpn,High,portal,Closed,李明,VPN 连不上,远程办公员工重置密码后无法连接公司 VPN,重置 VPN 配置并同步 AD 凭据,2026-04-01 10:30:00
+CN-002,2026-04-01 10:05:00,vpn,High,email,Closed,张伟,无法连接公司 VPN,销售同事登录 VPN 时提示认证超时,重置 VPN 配置并同步 AD 凭据,2026-04-01 11:20:00
+CN-003,2026-04-02 08:50:00,vpn,High,phone,Closed,王芳,VPN 登录失败,分支机构员工升级客户端后 VPN 登录失败,重装 VPN 客户端并刷新证书,2026-04-02 10:10:00
+CN-004,2026-04-02 11:00:00,printer,Medium,portal,Closed,陈宇,三楼打印机离线,共享打印机显示离线且打印队列卡住,重启打印后台服务并清空队列,2026-04-02 12:00:00
+CN-005,2026-04-03 09:25:00,printer,Low,email,Closed,刘静,打印队列卡住,打印机卡纸后队列一直无法继续打印,重启打印后台服务并清空队列,2026-04-03 10:00:00
+CN-006,2026-04-03 14:10:00,account,High,portal,Closed,孙浩,共享盘权限不足,新员工无法访问财务共享文件夹,更新 AD 组成员并刷新访问令牌,2026-04-03 15:30:00
+CN-007,2026-04-04 09:05:00,account,Medium,email,Closed,赵睿,邮箱密码过期,用户密码过期后无法登录邮箱,引导用户重置密码并刷新 MFA,2026-04-04 09:45:00
+CN-008,2026-04-05 10:00:00,software,High,phone,Closed,钱琳,CRM 客户端崩溃,CRM 桌面客户端启动时闪退,重新安装运行时依赖并清理客户端缓存,2026-04-05 13:20:00
+CN-009,2026-04-06 13:20:00,software,Medium,portal,Closed,何欣,Excel 插件消失,Office 修复后财务 Excel 插件不见了,重新注册插件并恢复启动配置,2026-04-06 14:00:00
+CN-010,2026-04-07 16:40:00,email,Medium,email,Closed,郭燕,Outlook 发件延迟,多名用户邮件卡在发件箱,重建 Outlook 配置并检查 SMTP 路由,2026-04-07 17:55:00
+CN-011,2026-04-08 09:15:00,hardware,Low,portal,Open,田宁,笔记本风扇噪音,用户反馈长时间会议后笔记本风扇异常响,等待现场硬件检查,
+CN-012,2026-04-08 15:00:00,email,Medium,email,Closed,吴可,邮件发送失败,外部客户邮件发送失败并提示退信,检查邮箱策略并释放服务端队列,2026-04-08 16:15:00

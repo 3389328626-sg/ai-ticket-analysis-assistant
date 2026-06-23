@@ -1,0 +1,5 @@
+pandas
+openpyxl
+openai
+jieba
+streamlit
